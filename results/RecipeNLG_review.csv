@@ -1,0 +1,8 @@
+feature,records_checked,missing_count,missing_percent,empty_list_count,malformed_list_count
+Index,2231142,0,0.0,,
+title,2231142,0,0.0,,
+ingredients,2231142,0,0.0,0,0
+directions,2231142,0,0.0,0,0
+link,2231142,0,0.0,,
+source,2231142,0,0.0,,
+NER,2231142,0,0.0,573,0
