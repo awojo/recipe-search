@@ -1,0 +1,3 @@
+query_id,precision,ndcg,reciprocal_rank
+Q001,0.2,0.9639404333166532,1.0
+Q002,0.1,0.6309297535714574,0.5
