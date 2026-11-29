@@ -1,0 +1,6 @@
+experiment_id,tokenizer,stemming,remove_stopwords,ranking
+E01,regex,false,false,tfidf
+E02,whitespace,false,false,tfidf
+E03,regex,true,false,tfidf
+E04,regex,false,true,tfidf
+E05,regex,false,false,tf
