@@ -4,3 +4,4 @@ E02,whitespace,false,false,tfidf
 E03,regex,true,false,tfidf
 E04,regex,false,true,tfidf
 E05,regex,false,false,tf
+E06,regex,false,false,bm25

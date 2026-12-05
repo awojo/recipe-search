@@ -37,7 +37,7 @@ query_id,recipe_id,relevance
 Directory: results/rankings/
 
 One CSV file per experimental configuration:
-E01.csv, E02.csv, E03.csv, E04.csv, E05.csv
+E01.csv, E02.csv, E03.csv, E04.csv, E05.csv, E06.csv
 
 Columns:
 query_id,recipe_id,rank,score
@@ -54,7 +54,8 @@ E01 is the baseline.
 E02 changes the tokenizer.
 E03 enables stemming.
 E04 enables stopword removal.
-E05 changes the ranking method.
+E05 changes the ranking method to TF.
+E06 changes the ranking method to BM25.
 
 Use the same corpus, queries, relevance judgments and
 retrieval depth for every configuration.

@@ -9,6 +9,7 @@
 | E03 | Pending | Pending | Pending |
 | E04 | Pending | Pending | Pending |
 | E05 | Pending | Pending | Pending |
+| E06 | Pending | Pending | Pending |
 
 ## Effect of Tokenization
 
@@ -30,7 +31,7 @@ Results and interpretation pending.
 
 ## Effect of Ranking Method
 
-Comparison: E01 and E05.
+Comparison: E01, E05, and E06.
 
 Results and interpretation pending.
 

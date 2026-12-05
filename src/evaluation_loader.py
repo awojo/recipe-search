@@ -4,7 +4,7 @@ import csv
 def load_queries(path):
     queries = {}
 
-    with open(path, encoding="utf-8", newline="") as file:
+    with open(path, encoding="utf-8-sig", newline="") as file:
         for row in csv.DictReader(file):
             query_id = row["query_id"]
             if query_id in queries:
@@ -17,7 +17,7 @@ def load_queries(path):
 def load_qrels(path):
     judgments = {}
 
-    with open(path, encoding="utf-8", newline="") as file:
+    with open(path, encoding="utf-8-sig", newline="") as file:
         for row in csv.DictReader(file):
             query_id = row["query_id"]
             recipe_id = row["recipe_id"]
@@ -39,7 +39,7 @@ def load_qrels(path):
 def load_rankings(path):
     results = {}
 
-    with open(path, encoding="utf-8", newline="") as file:
+    with open(path, encoding="utf-8-sig", newline="") as file:
         for row in csv.DictReader(file):
             query_id = row["query_id"]
             recipe_id = row["recipe_id"]

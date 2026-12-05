@@ -19,6 +19,7 @@ Queries -> Search Engine -> Ranked Recipes
 - E03: Stemming enabled.
 - E04: Stopword removal enabled.
 - E05: Term frequency ranking.
+- E06: BM25 ranking.
 
 Only one variable changes from the baseline
 in each experiment.
