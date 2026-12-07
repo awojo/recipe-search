@@ -40,3 +40,31 @@ See docs/evaluation_guide.md for execution instructions.
 
 Application verification results will be added
 after implementation.
+
+## Web application verification
+
+December 7, 2026
+
+Original automated tests: 45 passed.
+Additional application tests: 12 passed.
+Total: 57 passed.
+
+Verified:
+
+- Homepage and static asset delivery.
+- Application health and configuration availability.
+- Invalid request handling.
+- BM25 retrieval over 10,000 recipes.
+- Experimental configuration comparison.
+- Evaluation data for 30 queries and six configurations.
+- Q5 individual metric accuracy.
+- Binary relevance labels and relevant recipe counts.
+- Browser navigation and recipe detail dialogs.
+- Interactive metric charts.
+- Automatic refresh when search settings change.
+- Configuration naming and retrieval score explanations.
+- Execution time formatting and heading typography.
+
+The initial application test run completed in 9.850 seconds.
+Two static file response cleanup warnings were identified
+and addressed in the test implementation.

@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Recipe Search | The Search Party</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <script defer src="{{ url_for('static', filename='js/app.js') }}"></script>
+</head>
+<body>
+
+<header class="header">
+    <div class="header-inner">
+        <a class="brand" href="/">
+            <span class="brand-icon">R</span>
+            <span>
+                <strong>Recipe Search</strong>
+                <small>The Search Party</small>
+            </span>
+        </a>
+
+        <nav aria-label="Main navigation">
+            <button class="nav-button active" data-page="search">Search</button>
+            <button class="nav-button" data-page="compare">Experiments</button>
+            <button class="nav-button" data-page="evaluation">Evaluation</button>
+        </nav>
+
+        <span class="status" id="system-status">Checking system...</span>
+    </div>
+</header>
+
+<main class="container">
+
+    <section id="page-search" class="page active">
+
+        <div class="hero">
+            <div class="eyebrow">INFORMATION RETRIEVAL PROJECT</div>
+            <h1>Find your next recipe.</h1>
+            <p>Explore 10,000 recipes using classical information retrieval methods.</p>
+
+            <form id="search-form" class="search-form">
+                <input id="search-query"
+                       placeholder="Try chicken soup or tomato garlic pasta"
+                       aria-label="Recipe search query"
+                       maxlength="300" required>
+                <button class="primary" type="submit">Search recipes</button>
+            </form>
+
+            <div class="suggestions">
+                <span>Try searching:</span>
+                <button class="chip" data-query="chicken soup">Chicken soup</button>
+                <button class="chip" data-query="buttermilk pancakes">Pancakes</button>
+                <button class="chip" data-query="lentil soup">Lentil soup</button>
+                <button class="chip" data-query="banana bread with walnuts">Banana bread</button>
+            </div>
+        </div>
+
+        <div class="search-layout">
+            <aside class="panel settings">
+                <div class="eyebrow">CONFIGURATION</div>
+                <h2>Search settings</h2>
+
+                <label for="ranking">Ranking method</label>
+                <select id="ranking">
+                    <option value="bm25">BM25</option>
+                    <option value="tfidf">TF-IDF</option>
+                    <option value="tf">Term frequency</option>
+                </select>
+
+                <label for="tokenizer">Tokenizer</label>
+                <select id="tokenizer">
+                    <option value="regex">Regular expression</option>
+                    <option value="whitespace">Whitespace</option>
+                </select>
+
+                <label class="toggle">
+                    <input type="checkbox" id="stemming">
+                    <span>Porter stemming</span>
+                </label>
+
+                <label class="toggle">
+                    <input type="checkbox" id="stopwords">
+                    <span>Remove stopwords</span>
+                </label>
+
+                <label for="result-count">Number of results</label>
+                <select id="result-count">
+                    <option value="5">5 results</option>
+                    <option value="10" selected>10 results</option>
+                    <option value="20">20 results</option>
+                    <option value="50">50 results</option>
+                </select>
+
+                <div class="notice">
+                    BM25 is the default because it achieved the highest
+                    scores in our final experiments.
+                </div>
+
+                <button id="reset-settings" class="secondary full">
+                    Reset settings
+                </button>
+            </aside>
+
+            <div class="results-area">
+                <div id="search-summary" class="section-heading">
+                    <h2>Search results</h2>
+                    <p>Enter a query to explore the recipe collection.</p>
+                </div>
+
+                <div id="search-stats" class="stats-grid"></div>
+
+                <div id="search-results" aria-live="polite">
+                    <div class="empty-state">
+                        <div class="empty-icon">⌕</div>
+                        <h3>What would you like to cook?</h3>
+                        <p>Search by recipe name or ingredients.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <p class="disclaimer">
+            Results are based on lexical matching. Ingredient exclusions
+            and dietary restrictions are not explicitly enforced.
+        </p>
+    </section>
+
+    <section id="page-compare" class="page">
+
+        <div class="page-heading">
+            <div class="eyebrow">EXPERIMENT PLAYGROUND</div>
+            <h1>Compare retrieval methods.</h1>
+            <p>Run the same query using different experimental configurations.</p>
+        </div>
+
+        <div class="panel">
+            <form id="compare-form">
+                <label for="compare-query">Search query</label>
+                <input id="compare-query" value="buttermilk pancakes"
+                       maxlength="300" required>
+
+                <div class="form-grid">
+                    <div>
+                        <label for="compare-a">Configuration A</label>
+                        <select id="compare-a"></select>
+                    </div>
+                    <div>
+                        <label for="compare-b">Configuration B</label>
+                        <select id="compare-b"></select>
+                    </div>
+                    <div>
+                        <label for="compare-c">Configuration C (optional)</label>
+                        <select id="compare-c"></select>
+                    </div>
+                </div>
+
+                <button type="submit" class="primary">Compare results</button>
+            </form>
+        </div>
+
+        <div id="compare-results" class="comparison-grid" aria-live="polite"></div>
+
+        <p class="disclaimer">
+            Raw retrieval scores from different ranking methods are
+            not directly comparable.
+        </p>
+
+    </section>
+
+    <section id="page-evaluation" class="page">
+
+        <div class="page-heading">
+            <div class="eyebrow">RESEARCH RESULTS</div>
+            <h1>Evaluation dashboard.</h1>
+            <p>Experimental results from six configurations and 30 evaluation queries.</p>
+        </div>
+
+        <div id="evaluation-stats" class="stats-grid"></div>
+
+        <div class="panel dashboard-panel">
+            <h2>Aggregate performance</h2>
+            <p>Average metric values across all 30 queries.</p>
+
+            <div id="metric-controls" class="metric-controls">
+                <button class="chip active" data-metric="P@10">Precision</button>
+                <button class="chip" data-metric="NDCG@10">nDCG</button>
+                <button class="chip" data-metric="MRR@10">MRR</button>
+            </div>
+
+            <div id="metric-chart"></div>
+            <div id="evaluation-table" class="table-scroll"></div>
+        </div>
+
+        <div class="panel dashboard-panel">
+            <h2>Base versus modified queries</h2>
+            <p>Performance when additional requirements are introduced.</p>
+            <div id="paired-chart"></div>
+        </div>
+
+        <div class="panel dashboard-panel">
+            <h2>Individual query analysis</h2>
+            <p>Inspect the performance of every configuration for a selected query.</p>
+
+            <label for="evaluation-query">Evaluation query</label>
+            <select id="evaluation-query"></select>
+
+            <div id="query-rubric" class="notice"></div>
+            <div id="query-metrics" class="table-scroll"></div>
+
+            <button id="inspect-query" class="primary">
+                Inspect ranked recipes
+            </button>
+
+            <div id="query-inspection" aria-live="polite"></div>
+        </div>
+
+        <div class="panel dashboard-panel">
+            <h2>Evaluation methodology</h2>
+
+            <div class="methodology-grid">
+                <div><strong>10,000</strong><span>Recipes</span></div>
+                <div><strong>30</strong><span>Queries</span></div>
+                <div><strong>6</strong><span>Configurations</span></div>
+                <div><strong>1,800</strong><span>Retrieval entries</span></div>
+                <div><strong>613</strong><span>Judged pairs</span></div>
+                <div><strong>54</strong><span>Manually resolved cases</span></div>
+            </div>
+
+            <p>
+                Initial relevance judgments were generated using a
+                language model. Ross Toth manually resolved 54 flagged
+                cases. Final relevance scores are binary.
+            </p>
+
+            <p>
+                The evaluation uses pooled relevance judgments.
+                Corpus-wide recall and statistical significance
+                were not established.
+            </p>
+        </div>
+
+    </section>
+
+</main>
+
+<dialog id="recipe-dialog">
+    <div class="dialog-header">
+        <span class="eyebrow">RECIPE DETAILS</span>
+        <button id="close-dialog" class="secondary" aria-label="Close recipe">Close</button>
+    </div>
+    <div id="recipe-detail"></div>
+</dialog>
+
+<footer>
+    <div class="footer-inner">
+        <div>
+            <strong>The Search Party</strong>
+            <p>Aayush Guragain · Ross Toth · Andrew Wojciechowski</p>
+        </div>
+        <div>
+            <strong>CS 6821 Information Retrieval</strong>
+            <p>Western Michigan University · Fall 2026</p>
+        </div>
+        <a href="https://github.com/awojo/recipe-search"
+           target="_blank" rel="noopener noreferrer">GitHub repository</a>
+    </div>
+</footer>
+
+</body>
+</html>

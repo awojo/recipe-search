@@ -123,3 +123,29 @@ It does not replace the other contributors' disclosures.
 AI assistance for web application implementation,
 testing, and deployment will be documented here
 as that work is completed.
+
+## Web application development
+
+Date: December 7, 2026
+
+Purpose of AI assistance:
+
+- Design a browser interface for the existing IR system.
+- Generate Flask backend integration and frontend code.
+- Develop interactive experimental visualizations.
+- Improve interface behavior, terminology and typography.
+- Generate automated application tests and documentation.
+- Diagnose and correct minor implementation issues.
+
+Human involvement:
+
+Aayush executed the implementation locally, tested the
+application, inspected search results and evaluation charts,
+provided screenshots, requested interface improvements
+and verified the automated test results.
+
+The AI-assisted application development did not change
+the original retrieval algorithms or experimental scores.
+
+Normal application use does not require a language model
+or external API.

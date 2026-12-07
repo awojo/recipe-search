@@ -79,3 +79,31 @@ retrieval system or experimental reproducibility.
 
 The approved additional development budget is zero.
 No paid services or additional paid API calls are planned.
+
+## December 7, 2026: Web application
+
+Aayush developed a Flask web application using the existing
+retrieval engine and experimental evaluation results.
+
+Implemented three interactive sections:
+
+- Recipe search with configurable retrieval settings.
+- Side by side experimental configuration comparison.
+- Evaluation dashboard with aggregate metrics, individual
+  query analysis and relevance inspection.
+
+Browser testing was performed locally.
+
+Interface refinements included automatic search refresh,
+clearer configuration names, retrieval score explanations,
+improved typography, timing units and hiding empty
+ingredient matching sections.
+
+Added 12 permanent application tests and a user guide.
+
+All 57 automated tests passed.
+
+The original retrieval algorithms and experimental
+results were preserved.
+
+No additional paid services or API calls were required.

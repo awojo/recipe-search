@@ -74,3 +74,24 @@ unit tests, coverage checks, and numerical comparisons.
 The relevance judging process was completed separately
 by Ross Toth and is documented in his contributions
 and the evaluation methodology.
+
+## Web application development
+
+Developed an interactive Flask web application integrating
+the existing recipe retrieval engine and evaluation framework.
+
+Implemented configurable recipe search, experimental
+configuration comparison, interactive evaluation charts,
+individual query analysis and recipe relevance inspection.
+
+Performed local browser testing and interface refinements.
+
+Added 12 automated application tests, bringing the complete
+test suite to 57 tests, and documented installation,
+dataset preparation and application usage.
+
+Used ChatGPT for implementation assistance, debugging
+and documentation. Executed and verified the application
+locally.
+
+No additional expenditure was required.
