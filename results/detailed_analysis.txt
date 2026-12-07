@@ -1,0 +1,83 @@
+DETAILED EXPERIMENTAL ANALYSIS
+============================================================
+
+1. BM25 versus TF-IDF baseline
+precision: 0.3067 -> 0.3667 | absolute change: +0.0600 | relative change: +19.57%
+ndcg: 0.4527 -> 0.5321 | absolute change: +0.0794 | relative change: +17.53%
+reciprocal_rank: 0.5234 -> 0.5739 | absolute change: +0.0505 | relative change: +9.64%
+
+2. Base versus modified queries
+
+E01
+  precision: base=0.4733, modified=0.1400, change=-0.3333
+  ndcg: base=0.6351, modified=0.2704, change=-0.3648
+  reciprocal_rank: base=0.7389, modified=0.3079, change=-0.4310
+
+E02
+  precision: base=0.4867, modified=0.1333, change=-0.3533
+  ndcg: base=0.6392, modified=0.2407, change=-0.3984
+  reciprocal_rank: base=0.7579, modified=0.2519, change=-0.5061
+
+E03
+  precision: base=0.4533, modified=0.1600, change=-0.2933
+  ndcg: base=0.5752, modified=0.2786, change=-0.2966
+  reciprocal_rank: base=0.7000, modified=0.3500, change=-0.3500
+
+E04
+  precision: base=0.4733, modified=0.1333, change=-0.3400
+  ndcg: base=0.6322, modified=0.2656, change=-0.3666
+  reciprocal_rank: base=0.7389, modified=0.3079, change=-0.4310
+
+E05
+  precision: base=0.4600, modified=0.1067, change=-0.3533
+  ndcg: base=0.5915, modified=0.2014, change=-0.3901
+  reciprocal_rank: base=0.8167, modified=0.2611, change=-0.5556
+
+E06
+  precision: base=0.5733, modified=0.1600, change=-0.4133
+  ndcg: base=0.7477, modified=0.3165, change=-0.4312
+  reciprocal_rank: base=0.7967, modified=0.3511, change=-0.4456
+
+3. BM25 precision wins, ties and losses
+Wins: 9
+Ties: 16
+Losses: 5
+
+4. Largest BM25 improvements
+Q5: buttermilk pancakes: 0.40 -> 0.90 (+0.50)
+Q29: lentil soup: 0.40 -> 0.90 (+0.50)
+Q14: baked macaroni and cheese: 0.50 -> 0.80 (+0.30)
+Q13: macaroni and cheese: 0.50 -> 0.80 (+0.30)
+Q1: chicken soup: 0.00 -> 0.30 (+0.30)
+
+5. Largest BM25 declines
+Q24: cucumber salad with vinegar dressing: 0.50 -> 0.30 (-0.20)
+Q27: cheesecake: 0.80 -> 0.60 (-0.20)
+Q28: no-bake cheesecake: 0.50 -> 0.30 (-0.20)
+Q15: salsa: 0.50 -> 0.40 (-0.10)
+Q3: apple pie: 0.90 -> 0.80 (-0.10)
+
+6. Queries with zero relevant results across all configurations
+Q2: chicken soup without dairy
+Q6: buttermilk pancakes without eggs
+Q8: slow cooker lamb stew
+Q10: spaghetti meat sauce with ground pork
+Q16: roasted tomato salsa
+Q20: oatmeal peanut butter cookies
+Q26: quinoa stuffed bell peppers
+
+7. Queries with at least one relevant result
+E01: 21/30 queries
+E02: 21/30 queries
+E03: 20/30 queries
+E04: 21/30 queries
+E05: 20/30 queries
+E06: 23/30 queries
+
+8. Total relevant retrieval entries
+E01: 92/300
+E02: 93/300
+E03: 92/300
+E04: 91/300
+E05: 85/300
+E06: 110/300

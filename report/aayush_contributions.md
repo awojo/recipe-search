@@ -1,34 +1,76 @@
 # Individual Contributions
 
-Name: Aayush Guragain
-Team: The Search Party
+**Aayush Guragain**
 
-## Completed Work
+The Search Party
 
-- Implemented Precision@10, NDCG@10, and MRR@10.
+## Evaluation Framework
+
+- Implemented precision, DCG, nDCG, reciprocal rank,
+  and mean reciprocal rank calculations.
 - Developed CSV loaders for queries, relevance
-  judgments, and ranked search results.
-- Implemented an automated evaluation runner.
-- Proposed five experimental configurations.
-- Developed an automated experiment comparison program.
-- Implemented graph generation using Matplotlib.
-- Created 17 unit tests and verified that all passed.
-- Tested the evaluation pipeline using synthetic data.
-- Prepared integration documentation.
-- Drafted evaluation methodology, experimental design,
-  evaluation formulas, and results sections.
+  judgments, and ranked retrieval results.
+- Implemented automated individual query evaluation
+  and aggregate experimental comparisons.
+- Developed 17 unit tests for the evaluation framework.
 
-## Pending Work
+## Integration and Verification
 
-- Integration with the recipe search engine.
-- Evaluation using actual queries and relevance judgments.
-- Execution of retrieval experiments.
-- Interpretation of experimental results.
-- Final report and presentation.
+- Integrated the evaluation framework with Andrew's
+  recipe search engine.
+- Reproduced the fixed 10,000-recipe dataset sample.
+- Verified the shared dataset fingerprint.
+- Successfully ran all 45 existing project unit tests.
+- Tested ranking generation, judging sheet generation,
+  evaluation, and visualization.
+- Compared preliminary judging workloads at different
+  retrieval cutoffs.
+
+## Final Experimental Evaluation
+
+- Generated rankings for all six configurations
+  using the final 30-query evaluation set.
+- Verified all 1,800 retrieval entries against
+  the 613 unique relevance judgments.
+- Confirmed that no judgments were missing or duplicated.
+- Calculated P@10, nDCG@10, and MRR@10.
+- Generated 180 individual query evaluation records.
+- Independently recalculated and verified all 18
+  aggregate metric values from individual query results.
+
+## Experimental Analysis
+
+- Compared BM25 with the TF-IDF baseline.
+- Analyzed tokenization, stemming, and stopword removal.
+- Compared base queries with modified queries.
+- Identified individual query improvements and declines.
+- Examined queries with no relevant retrieved results.
+- Generated six experimental graphs.
+- Implemented reusable experimental analysis scripts.
+
+## Documentation
+
+- Prepared the evaluation methodology.
+- Documented experimental configurations and metrics.
+- Wrote the experimental results and analysis section.
+- Prepared evaluation and reproduction instructions.
+- Prepared presentation content covering the
+  evaluation methodology, findings, and limitations.
 
 ## Development Tools
 
-Python, Git, GitHub, unittest, CSV, and Matplotlib.
+Python, Matplotlib, Git, GitHub, and Terminal.
 
-ChatGPT assisted with implementation, test development,
-documentation, and development instructions.
+## AI Assistance
+
+ChatGPT assisted with project planning, implementation,
+debugging, verification procedures, experimental
+analysis, documentation, and presentation preparation.
+
+I executed the implementation and evaluation commands,
+reviewed their outputs, and verified the results through
+unit tests, coverage checks, and numerical comparisons.
+
+The relevance judging process was completed separately
+by Ross Toth and is documented in his contributions
+and the evaluation methodology.

@@ -1,11 +1,19 @@
 # Experimental Design
 
-Six experimental configurations are proposed to
-evaluate the effects of tokenization, stemming,
-stopword removal, and ranking methods on recipe
-retrieval effectiveness.
+## Controlled Variables
 
-| Experiment | Tokenizer | Stemming | Stopword Removal | Ranking |
+- Corpus: 10,000 RecipeNLG recipes
+- Sample fingerprint: 52539e807936
+- Evaluation queries: 30
+- Query pairs: 15
+- Retrieval cutoff: 10
+- Relevance scale: Binary (0 or 1)
+- Unique relevance judgments: 613
+- Evaluation metrics: P@10, nDCG@10, MRR@10
+
+## Experimental Configurations
+
+| ID | Tokenizer | Stemming | Stopword Removal | Ranking |
 |---|---|---|---|---|
 | E01 | Regex | No | No | TF-IDF |
 | E02 | Whitespace | No | No | TF-IDF |
@@ -14,39 +22,33 @@ retrieval effectiveness.
 | E05 | Regex | No | No | TF |
 | E06 | Regex | No | No | BM25 |
 
-Experiment E01 serves as the baseline configuration.
-Each subsequent experiment changes one variable
-while keeping the remaining variables constant.
+Each configuration changes one factor relative to
+the E01 baseline.
 
-E02 evaluates the effect of whitespace tokenization
-compared with regular expression tokenization.
+## Research Hypothesis
 
-E03 evaluates the effect of stemming on retrieval.
+BM25 will retrieve more relevant recipes in the
+top 10, on average, than the TF-IDF baseline.
 
-E04 evaluates the effect of removing stopwords.
+## Secondary Comparisons
 
-E05 compares term frequency with term frequency
-inverse document frequency ranking. Both use
-log-scaled term frequency, 1 + ln(tf), so the
-comparison isolates the IDF factor.
+- Regex versus whitespace tokenization
+- Stemming versus no stemming
+- Stopword removal versus no removal
+- TF versus TF-IDF versus BM25
+- Base queries versus modified queries
+- Vocabulary size across preprocessing configurations
 
-E06 compares Okapi BM25 (k1 = 1.2, b = 0.75) with
-TF-IDF ranking.
+## Evaluation Procedure
 
-All experiments will use the same recipe corpus,
-search queries, relevance judgments, and retrieval
-depth of 10.
+1. Generate rankings using the fixed recipe sample.
+2. Pool the top 10 results from all configurations.
+3. Remove duplicate query-recipe pairs.
+4. Assign binary relevance judgments using written rubrics.
+5. Manually resolve cases flagged by the language model.
+6. Verify complete relevance judgment coverage.
+7. Calculate individual and aggregate evaluation metrics.
+8. Compare results and generate visualizations.
 
-Every configuration indexes the same fields: the
-recipe title, counted three times, the ingredient
-lines, and the directions. The title weight, the
-inclusion of directions, and log-scaled rather than
-raw term frequency were chosen on development
-queries that are not part of the evaluation set.
-
-The evaluation program generates a CSV comparison
-table containing the average Precision@10, NDCG@10,
-and MRR@10 for each configuration.
-
-Matplotlib is used to generate graphs comparing
-the performance of the six configurations.
+The final evaluation uses the existing relevance
+judgments and requires no additional API calls.
