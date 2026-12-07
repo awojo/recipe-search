@@ -1,0 +1,29 @@
+{
+  "type": "json_schema",
+  "name": "recipe_relevance_judgments",
+  "strict": true,
+  "schema": {
+    "type": "object",
+    "properties": {
+      "judgments": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "query_id": { "type": "string" },
+            "recipe_id": { "type": "string" },
+            "decision": {
+              "type": "string",
+              "enum": ["0", "1", "needs_review"]
+            },
+            "reason": { "type": "string" }
+          },
+          "required": ["query_id", "recipe_id", "decision", "reason"],
+          "additionalProperties": false
+        }
+      }
+    },
+    "required": ["judgments"],
+    "additionalProperties": false
+  }
+}
