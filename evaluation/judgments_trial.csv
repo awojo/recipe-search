@@ -1,0 +1,39 @@
+query_id,recipe_id,decision,reason
+Q5,1061723,1,The batter includes 1 cup of buttermilk and is cooked into pancakes on a griddle.
+Q5,106837,0,"The buttermilk goes into a gelatin salad, not pancake batter."
+Q5,111751,1,Buttermilk is mixed into the sourdough pancake batter before griddle cooking.
+Q5,1309094,needs_review,"The ingredients list both milk and buttermilk, but the batter directions mention only milk. Confirm whether the buttermilk is added."
+Q5,149942,0,"The buttermilk is used to make fudge, not pancakes."
+Q5,1575654,1,The recipe whisks buttermilk into the blueberry cornmeal pancake batter.
+Q5,1579620,1,The recipe mixes buttermilk with the eggs and melted butter to make the pancake batter.
+Q5,18824,0,The Dutch baby lists regular milk and no buttermilk or buttermilk pancake mix.
+Q5,189254,0,The pancakes use regular milk and no buttermilk or buttermilk pancake mix.
+Q5,190130,0,"The honey pancake batter uses skim milk, with no buttermilk or buttermilk pancake mix."
+Q5,1985983,1,Buttermilk is whisked with eggs and oil for the pancake batter.
+Q5,2022094,0,The potato pancakes contain neither buttermilk nor buttermilk pancake mix.
+Q5,2073008,0,The recipe bakes a banana cake in loaf pans rather than making pancakes.
+Q5,2089084,1,"Skim milk buttermilk is listed among the pancake batter ingredients, not the syrup ingredients."
+Q5,2213611,1,Buttermilk is one of the wet ingredients mixed into the whole-grain pancake batter.
+Q5,610340,0,"The batter uses sweet milk, with no buttermilk or buttermilk pancake mix."
+Q5,723695,0,"Buttermilk goes into the pie filling, not pancake batter."
+Q5,793559,0,The potato pancake mixture contains neither buttermilk nor buttermilk pancake mix.
+Q5,83848,0,The batter uses regular milk and Bisquick that is not identified as a buttermilk pancake mix.
+Q5,891111,0,"The recipe adds no buttermilk, and its Bisquick is not identified as a buttermilk pancake mix."
+Q5,979983,1,"Buttermilk is the only milk listed, so the direction to add milk puts it in the whole-wheat pancake batter."
+Q6,1061723,0,The pancake batter includes one beaten egg.
+Q6,111751,0,"The sourdough pancake batter includes one egg, regardless of the Bisquick's egg content."
+Q6,1309094,0,"The directions add whole eggs, yolks, and whipped egg whites to the batter."
+Q6,1575654,0,Three eggs are whisked into the pancake batter.
+Q6,1579620,0,Two whole eggs are mixed into the buttermilk pancake batter.
+Q6,18824,0,The Dutch baby calls for two eggs and lists no buttermilk or buttermilk pancake mix.
+Q6,189254,0,The batter contains one egg and uses regular milk rather than buttermilk.
+Q6,1985983,0,Two eggs are whisked into the batter.
+Q6,2022094,0,The potato pancake mixture contains three beaten eggs and no buttermilk.
+Q6,2073008,0,"The finished dish is banana cake, and two eggs are added to its batter."
+Q6,2213611,0,The whole-grain buttermilk pancake batter includes one large egg.
+Q6,610340,0,The batter includes a beaten egg and uses sweet milk rather than buttermilk.
+Q6,674196,0,"The recipe makes cookies, not pancakes, and two eggs are stirred into the dough."
+Q6,723695,0,"The recipe makes pie, not pancakes, and the filling contains five eggs."
+Q6,83848,0,"Four eggs are added to the batter, so the recipe fails regardless of the Bisquick's egg content."
+Q6,891111,0,"Two beaten eggs are added to the zucchini pancake mixture, regardless of the Bisquick's egg content."
+Q6,979983,0,The whole-wheat pancake batter includes two large eggs.

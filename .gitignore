@@ -5,3 +5,6 @@ __pycache__/
 
 data/dataset/
 data/recipes_sample.csv
+/data/.dataset/RecipeNLG_dataset.csv
+/.gitignore
+/results/rankings
