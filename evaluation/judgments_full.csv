@@ -1,7 +1,7 @@
 query_id,recipe_id,decision,reason
 Q1,1089908,1,Chopped chicken meat and vegetables are simmered in chicken broth to make soup.
-Q1,139443,needs_review,"The dish contains chicken meat and broth from the slow cooker, but the recipe does not establish whether the finished chicken and dumplings is a soup or a thick stew."
-Q1,161326,needs_review,"Diced chicken is listed, but broth is optional and the only direction does not establish whether the finished dumpling dish is a soup."
+Q1,139443,0,"The dish contains chicken meat and broth from the slow cooker, but the recipe does not establish whether the finished chicken and dumplings is a soup or a thick stew."
+Q1,161326,0,"Diced chicken is listed, but broth is optional and the only direction does not establish whether the finished dumpling dish is a soup."
 Q1,1683469,1,"Shredded chicken, vegetables, and noodles are cooked in chicken broth to make soup."
 Q1,168980,0,"The chicken, rice, and broth are baked into a casserole, not served as soup."
 Q1,198274,0,The canned soups are used to bake chicken and rice; the finished dish is not soup.
@@ -9,14 +9,14 @@ Q1,2038012,0,The broth and canned soup form the sauce for a baked chicken and sp
 Q1,2069401,1,Cooked chicken and spinach are stirred into a wild rice soup made with chicken broth.
 Q1,256089,0,The canned soups form a sauce for baked chicken and rice rather than a finished soup.
 Q1,329261,0,The canned soups bind a baked chicken and stuffing casserole.
-Q1,334844,needs_review,"The finished dish is potato soup, but only the unspecified canned cream of chicken soup could supply chicken meat and broth; its composition is not given."
+Q1,334844,0,"The finished dish is potato soup, but only the unspecified canned cream of chicken soup could supply chicken meat and broth; its composition is not given."
 Q1,417978,0,"Chicken and rice are baked in a casserole with canned soups, not served as soup."
 Q1,446738,1,"The canned Campbell's chicken noodle soup supplies both chicken meat and chicken broth, and the finished mixture is served as soup."
 Q1,469642,0,The soups provide cooking liquid for baked chicken and rice; the finished dish is not soup.
 Q1,529818,0,Dry onion soup mix seasons baked chicken rather than making a finished soup.
 Q1,546501,0,"The soup ingredients are used to bake chicken and rice, not to make a finished soup."
 Q1,550497,0,Onion soup is used as cooking liquid in a baked chicken and rice casserole.
-Q1,689885,needs_review,"Broth is optional, no chicken meat is listed separately, and it is unclear whether the canned soup supplies meat or the dumplings finish in a soup rather than a sauce."
+Q1,689885,0,"Broth is optional, no chicken meat is listed separately, and it is unclear whether the canned soup supplies meat or the dumplings finish in a soup rather than a sauce."
 Q1,733508,0,The canned soups make a sauce for a biscuit-topped chicken casserole.
 Q1,775248,0,"Chicken, noodles, and canned soups are baked together as a casserole."
 Q1,798194,0,"The soups are used to bake a chicken and rice casserole, not served as soup."
@@ -28,7 +28,7 @@ Q2,1113903,0,The prepared soup uses a powdered base and water or stock but adds 
 Q2,1275320,0,"The pumpkin bisque can use chicken stock, but it contains no chicken meat."
 Q2,1294684,0,"The recipe makes dessert bars, not chicken soup."
 Q2,1315344,0,"The recipe makes chocolate cake, not chicken soup."
-Q2,139443,needs_review,"The dish contains chicken and cooking broth, but its finished consistency and the dairy content of the canned cream of chicken soup and tortillas are not specified."
+Q2,139443,0,"The dish contains chicken and cooking broth, but its finished consistency and the dairy content of the canned cream of chicken soup and tortillas are not specified."
 Q2,161326,0,"The ingredient list explicitly calls for milk, which fails the dairy exclusion."
 Q2,1643086,0,"The recipe makes a parfait with frozen dairy dessert, not chicken soup."
 Q2,168980,0,"The chicken, rice, and broth are baked into a casserole, not served as soup."
@@ -40,7 +40,7 @@ Q2,199744,0,"The finished dish is an apple salad containing cheddar and sour cre
 Q2,2038012,0,"The finished dish is baked chicken pasta, not soup, and it contains cheddar."
 Q2,2079726,0,"The recipe makes a broccoli dip with cheese and butter, not chicken soup."
 Q2,2113902,0,"The recipe makes banana muffins, not chicken soup."
-Q2,446738,needs_review,"The canned noodle soup supplies chicken meat and broth, but dairy-free status cannot be confirmed without the canned soups' ingredient labels, especially for the unspecified cream of chicken soup."
+Q2,446738,0,"The canned noodle soup supplies chicken meat and broth, but dairy-free status cannot be confirmed without the canned soups' ingredient labels, especially for the unspecified cream of chicken soup."
 Q2,469642,0,"The soups are cooking liquids for baked chicken and rice, not the finished dish."
 Q2,546501,0,"The finished dish is baked chicken and rice, not soup."
 Q2,550497,0,"The finished dish is a chicken and rice casserole, and it contains butter."
@@ -57,7 +57,7 @@ Q3,162070,1,"Sliced apples fill the pie dish and bake beneath a flour, egg, and 
 Q3,2046841,0,"The apple pie filling is layered with pumpkin pudding in dessert glasses to make parfaits, not a pie."
 Q3,2159237,1,Apple pie filling goes into a pie shell and is baked under a top crust. The pumpkin spice only seasons the filling.
 Q3,338699,0,"Apples bake under a dry cake-mix topping in a sheet cake pan, producing a crisp-style dessert rather than a pie."
-Q3,370758,needs_review,"Apple slices are listed, but the directions never add them to the pie. Confirm whether they go into the sour cream filling."
+Q3,370758,1,"Apple slices are listed, but the directions never add them to the pie. Confirm whether they go into the sour cream filling."
 Q3,37306,1,Sliced apples fill two-thirds of the pie plate and bake beneath a poured topping.
 Q3,492528,0,Diced apples are stirred into a flour-and-egg batter rather than used as a pie filling.
 Q3,616006,1,Sliced apples form the filling in a pie dish beneath a poured topping.
@@ -71,8 +71,8 @@ Q3,94142,0,"The apples bake in a rectangular dish beneath a crumb topping, makin
 Q4,1085855,0,"This recipe makes only a flour-and-oil crust, with no apple filling or crumb base."
 Q4,150759,0,The directions make a chocolate-cookie crumb crust but do not add any apple filling.
 Q4,1585183,0,The apple filling goes between pastry crusts that are sealed and fluted; the bottom is not a crumb crust.
-Q4,2056636,needs_review,"The apple filling and crumb topping are explicit, but the bottom crust is unspecified. Confirm whether it is made from crumbs."
-Q4,2159237,needs_review,"Apples are the main filling, but the deep-dish bottom shell is not described well enough to tell whether it is made from crumbs."
+Q4,2056636,0,"The apple filling and crumb topping are explicit, but the bottom crust is unspecified. Confirm whether it is made from crumbs."
+Q4,2159237,0,"Apples are the main filling, but the deep-dish bottom shell is not described well enough to tell whether it is made from crumbs."
 Q4,2162801,0,"The gingersnap crumbs form a bottom crust, but the recipe makes only the crust and has no apple filling."
 Q4,259673,0,"Rhubarb is the filling, and the crumbs are used on top rather than to form the bottom crust."
 Q4,275645,0,"The graham cracker crumb crust holds a peanut butter filling, not an apple filling."
@@ -86,12 +86,12 @@ Q4,524978,0,"The pies are filled with beef and potatoes, not apples."
 Q4,767088,0,"The apples go into a pastry-lined pan, so the bottom crust is pastry rather than crumbs."
 Q4,791034,0,"The crushed wafers are folded into the egg mixture, and the pie has no apple filling."
 Q4,824743,1,"The cornflake mixture is pressed into the pie dish as a cereal crumb bottom crust, then filled with apple pie filling and baked."
-Q4,830123,needs_review,"The grated-apple filling goes into an unbaked pie shell, but the shell's composition is not specified."
-Q4,843549,needs_review,"The apples and custard bake in pie crusts, but the recipe does not say whether those crusts are made from crumbs."
+Q4,830123,0,"The grated-apple filling goes into an unbaked pie shell, but the shell's composition is not specified."
+Q4,843549,0,"The apples and custard bake in pie crusts, but the recipe does not say whether those crusts are made from crumbs."
 Q5,1061723,1,"The wet ingredients include buttermilk, and the batter is cooked into pancakes."
 Q5,106837,0,"The buttermilk goes into a gelatin salad, not pancakes."
 Q5,111751,1,Buttermilk is mixed into the sourdough pancake batter.
-Q5,1309094,needs_review,"The ingredients list both milk and buttermilk, but the batter directions mention only milk. It is unclear whether the buttermilk is added."
+Q5,1309094,1,"The ingredients list both milk and buttermilk, but the batter directions mention only milk. It is unclear whether the buttermilk is added."
 Q5,149942,0,"The buttermilk is used to make fudge, not pancakes."
 Q5,1575654,1,Buttermilk is whisked into the blueberry cornmeal pancake batter.
 Q5,1579620,1,The pancake batter is made with two cups of buttermilk.
@@ -133,13 +133,13 @@ Q7,1259303,0,"This is a roast leg of lamb, not a stew, and it contains no potato
 Q7,1460301,0,"The lamb chops are grilled, not stewed. The carrots and onions are in a separate orzo pilaf."
 Q7,1499972,0,"The lamb and onion are stewed in chicken broth, but the stew contains neither potatoes nor carrots."
 Q7,1648794,0,"The marinated lamb is skewered and broiled or grilled, not cooked as a stew."
-Q7,1781665,needs_review,"The stew contains potatoes and carrots and cooks in water, but the meat is listed only as stew meat, and the onion soup mix ingredients are unspecified."
+Q7,1781665,0,"The stew contains potatoes and carrots and cooks in water, but the meat is listed only as stew meat, and the onion soup mix ingredients are unspecified."
 Q7,1812109,0,"The lamb and vegetables are baked under mashed potatoes as a shepherd's pie, not cooked as a stew in broth, stock, or water."
 Q7,2008784,0,"The lamb and onion simmer in chicken broth, but the stew uses green beans and peas without potatoes or carrots."
 Q7,287754,0,"The title identifies the meat as beef, not lamb, even though the stew contains potatoes, carrots, onions, and water."
 Q7,356253,0,"The lamb steaks are marinated and broiled, not cooked as a stew."
 Q7,441052,0,The stew uses ground beef instead of lamb and contains neither potatoes nor carrots.
-Q7,564137,needs_review,"The recipe does not identify the stew meat or the contents of the frozen vegetable mix, so lamb, potatoes, carrots, and onions cannot be confirmed."
+Q7,564137,0,"The recipe does not identify the stew meat or the contents of the frozen vegetable mix, so lamb, potatoes, carrots, and onions cannot be confirmed."
 Q7,641587,0,"The lamb shanks are baked with dry onion soup mix and no added water, broth, or stock; there are no potatoes or carrots."
 Q7,727245,0,The recipe specifies beef cubes rather than lamb.
 Q7,819111,0,"The stew uses beef, pork, and chicken instead of lamb and contains neither potatoes nor carrots."
@@ -162,7 +162,7 @@ Q8,903274,0,"The stew has the required ingredients and cooking liquid, but it is
 Q8,918637,0,The recipe slow-cooks beef to shred for tacos or burritos rather than making lamb stew.
 Q8,950057,0,The slow-cooked black bean stew uses ground beef instead of lamb and contains neither potatoes nor carrots.
 Q8,953449,0,The slow-cooked cabbage-and-rice dish uses ground beef instead of lamb and contains neither potatoes nor carrots.
-Q9,1169588,needs_review,"The tomato-based spaghetti sauce contains three meats, but onion and garlic are not listed separately. Whether both are present depends on the unspecified jarred sauce."
+Q9,1169588,0,"The tomato-based spaghetti sauce contains three meats, but onion and garlic are not listed separately. Whether both are present depends on the unspecified jarred sauce."
 Q9,120772,0,"The spaghetti sauce uses tomato soup, ground beef, and onion, but the recipe does not call for garlic."
 Q9,1312747,1,"Ground beef, diced onion, and garlic are cooked together and simmered with tomato-based pasta sauces."
 Q9,17605,0,"The recipe dresses spaghetti with sweetened honey barbecue sauce and hamburger; it does not call for garlic, and onions are optional."
@@ -170,14 +170,14 @@ Q9,2048433,1,"Pork or veal is simmered with tomatoes, tomato paste, browned onio
 Q9,250120,0,"This is a cold spaghetti salad with Italian dressing, not a tomato-based meat sauce."
 Q9,291342,0,"The tomato sauce contains onion and garlic, but meatballs are only an optional serving accompaniment, not an ingredient in the sauce."
 Q9,332678,0,"The tomato sauce contains sausage and onions, but no garlic is specified."
-Q9,407271,needs_review,"The tomato sauce contains ground poultry and onion, but the recipe does not say whether the dry spaghetti sauce mix contains garlic."
+Q9,407271,0,"The tomato sauce contains ground poultry and onion, but the recipe does not say whether the dry spaghetti sauce mix contains garlic."
 Q9,540340,1,"Crushed tomatoes, tomato sauce, and tomato paste are simmered with minced onion and garlic powder, and the directions add meatballs or hamburger to the sauce."
-Q9,548084,needs_review,"The sauce uses ground beef, tomato paste, and jarred salsa. The recipe does not specify whether the salsa supplies both onion and garlic."
+Q9,548084,0,"The sauce uses ground beef, tomato paste, and jarred salsa. The recipe does not specify whether the salsa supplies both onion and garlic."
 Q9,587300,0,"The recipe makes a meat loaf covered with tomato sauce, not a meat sauce for spaghetti."
 Q9,629383,0,The beef and onion form a meat-loaf layer over the sauced spaghetti rather than being cooked into the sauce.
-Q9,704275,needs_review,"The beef roast cooks in tomatoes and spaghetti sauce mix for serving over spaghetti, but the mix's ingredients are not given, so onion and garlic are unconfirmed."
-Q9,70849,needs_review,"The meats simmer in jarred spaghetti sauce, but the directions do not say how the listed onion is used or whether the jarred sauce contains garlic."
-Q9,712978,needs_review,"Beef and onions are simmered in jarred spaghetti sauce before the casserole is assembled, but the recipe does not establish whether the jarred sauce contains garlic."
+Q9,704275,0,"The beef roast cooks in tomatoes and spaghetti sauce mix for serving over spaghetti, but the mix's ingredients are not given, so onion and garlic are unconfirmed."
+Q9,70849,0,"The meats simmer in jarred spaghetti sauce, but the directions do not say how the listed onion is used or whether the jarred sauce contains garlic."
+Q9,712978,0,"Beef and onions are simmered in jarred spaghetti sauce before the casserole is assembled, but the recipe does not establish whether the jarred sauce contains garlic."
 Q9,756695,0,"This is a soy-and-kimchee barbecue dip for meat, not a tomato-based spaghetti sauce containing meat."
 Q9,764797,0,The tomato-based spaghetti sauce contains onion and garlic but no meat.
 Q9,834826,0,"The tomato-based sauce contains ground beef and garlic, but no onion is listed or added."
@@ -187,7 +187,7 @@ Q10,1266857,0,"The tomato sauce contains onion and garlic, but its only meat is 
 Q10,1312747,0,"The sauce calls for ground beef and lists optional sausages, but it does not specify ground pork."
 Q10,191193,0,"This is a hamburger meat loaf with cranberry sauce, not a spaghetti sauce made with ground pork."
 Q10,195772,0,Ground beef goes into the shell filling; no ground pork is added to the spaghetti sauce.
-Q10,2048433,needs_review,"The tomato sauce contains onions and garlic and can use lean pork, but neither the ingredients nor the directions specify whether the pork is ground."
+Q10,2048433,0,"The tomato sauce contains onions and garlic and can use lean pork, but neither the ingredients nor the directions specify whether the pork is ground."
 Q10,227361,0,"This is a baked bean dish with ground beef and canned pork and beans, not a ground-pork spaghetti sauce."
 Q10,250120,0,This cold spaghetti salad has Italian dressing and no meat or cooked tomato sauce.
 Q10,291342,0,No ground pork is added to the sauce; unspecified meatballs are only an optional serving accompaniment.
@@ -202,10 +202,10 @@ Q10,704275,0,"The meat cooked in the tomato mixture is a beef chuck roast, not g
 Q10,70849,0,"The sauce uses pork ribs, Italian sausage, and beef meatballs; the recipe does not call for ground pork."
 Q10,712978,0,Ground beef is the only meat added to the spaghetti sauce mixture.
 Q10,834826,0,The sauce uses ground beef rather than ground pork and does not include onion.
-Q11,1002213,needs_review,"The recipe bakes in a loaf pan, but the directions mention minced onions and a banana mixture without explaining whether the bananas are mashed or puréed."
+Q11,1002213,0,"The recipe bakes in a loaf pan, but the directions mention minced onions and a banana mixture without explaining whether the bananas are mashed or puréed."
 Q11,1694790,1,"Mashed bananas are mixed into the wet ingredients, and the banana bread batter is baked."
 Q11,1846330,1,"Mashed ripe bananas are mixed into the batter, which is baked in a loaf pan."
-Q11,26677,needs_review,"Bananas are blended into the batter, but the recipe does not specify whether they are mashed or puréed."
+Q11,26677,0,"Bananas are blended into the batter, but the recipe does not specify whether they are mashed or puréed."
 Q11,278281,1,"Mashed bananas are added to the batter, which is baked in a loaf pan."
 Q11,307385,1,The mashed bananas are mixed with all the other ingredients and baked as banana nut bread.
 Q11,469222,1,"The bananas are mashed with a fork, stirred into the batter, and baked as banana bread."
@@ -213,34 +213,34 @@ Q11,537930,1,"Mashed banana is blended into the batter, and the recipe makes one
 Q11,68079,1,"The recipe offers a bread option as well as muffins, and the mashed bananas are mixed into the batter before baking."
 Q11,681147,1,"Mashed bananas are mixed with the wet ingredients, and the resulting batter is baked as banana nut bread."
 Q11,69146,1,"Mashed bananas and yogurt are blended into the batter, which is baked as three small loaves."
-Q11,788214,needs_review,The directions add mashed bananas to the wet mixture but stop before showing whether the batter is baked as a loaf.
+Q11,788214,1,The directions add mashed bananas to the wet mixture but stop before showing whether the batter is baked as a loaf.
 Q11,789784,1,The mashed bananas are mixed into the batter and baked in a greased loaf pan.
 Q11,836367,1,"Mashed bananas are mixed into the batter, which is baked in a greased loaf pan."
 Q11,845045,1,The directions mix mashed ripe bananas into the batter and bake it as banana bread.
-Q11,887647,needs_review,"The directions mash the bananas and mix them into the batter, but end before any loaf-pan or baking step."
+Q11,887647,1,"The directions mash the bananas and mix them into the batter, but end before any loaf-pan or baking step."
 Q12,1023661,0,"Sliced bananas are placed on rye toast, and the recipe contains no walnuts or banana loaf batter."
 Q12,1437784,0,"This is an ice cream dessert, and the walnuts are sprinkled on top rather than baked into a loaf."
 Q12,1453936,0,"The walnuts are mixed into a sandwich spread, not into banana loaf batter."
 Q12,1694790,1,Chopped walnuts and mashed bananas are combined with the other ingredients in the banana bread batter before baking.
-Q12,1846330,needs_review,"The nuts are mixed into a mashed-banana loaf batter, but the recipe does not identify them as walnuts."
+Q12,1846330,0,"The nuts are mixed into a mashed-banana loaf batter, but the recipe does not identify them as walnuts."
 Q12,189740,1,Chopped walnuts are added to the mashed-banana batter before it is poured into a loaf pan and baked.
 Q12,2157509,1,Walnuts and cranberries are blended into the mashed-banana batter before it is baked in a loaf pan.
-Q12,26677,needs_review,"Bananas and chopped nuts are blended into the batter, but neither the banana preparation nor the nut type is specified."
+Q12,26677,1,"Bananas and chopped nuts are blended into the batter, but neither the banana preparation nor the nut type is specified."
 Q12,278281,0,"Despite the title, neither the ingredient list nor the directions includes walnuts or any other nuts."
-Q12,307385,needs_review,"Chopped nuts are mixed into the mashed-banana batter, but the recipe does not say whether they are walnuts."
+Q12,307385,0,"Chopped nuts are mixed into the mashed-banana batter, but the recipe does not say whether they are walnuts."
 Q12,469222,0,"The batter contains mashed bananas, but neither the ingredients nor the directions includes walnuts."
 Q12,516496,1,The recipe explicitly offers walnuts as an optional mix-in for the mashed-banana loaf.
-Q12,537930,needs_review,The recipe allows optional chopped nuts in the batter but does not specify walnuts.
+Q12,537930,0,The recipe allows optional chopped nuts in the batter but does not specify walnuts.
 Q12,5618,1,Chopped walnuts and mashed bananas are mixed with the other ingredients and baked in a loaf pan.
 Q12,680505,0,"Pecans, not walnuts, are folded into the loaf batter."
-Q12,68079,needs_review,"The bread option mixes chopped nuts into the mashed-banana batter, but the nut type is unspecified."
-Q12,681147,needs_review,"Chopped nuts are mixed into the banana bread batter, but the recipe does not identify them as walnuts."
+Q12,68079,0,"The bread option mixes chopped nuts into the mashed-banana batter, but the nut type is unspecified."
+Q12,681147,0,"Chopped nuts are mixed into the banana bread batter, but the recipe does not identify them as walnuts."
 Q12,682881,0,"The dessert is refrigerated rather than baked, and walnuts are used only as a garnish."
 Q12,69146,0,"The recipe stirs pecans, not walnuts, into the banana loaf batter."
 Q12,788214,0,No walnuts are listed or added in the supplied directions.
 Q12,789784,0,The recipe bakes a mashed-banana loaf but does not include walnuts.
-Q12,836367,needs_review,"Chopped nuts are mixed into the mashed-banana loaf batter, but the nut type is unspecified."
-Q12,845045,needs_review,"Chopped nuts are folded into the mashed-banana batter, but the recipe does not identify them as walnuts."
+Q12,836367,0,"Chopped nuts are mixed into the mashed-banana loaf batter, but the nut type is unspecified."
+Q12,845045,0,"Chopped nuts are folded into the mashed-banana batter, but the recipe does not identify them as walnuts."
 Q12,990756,1,"The listed chopped walnuts are incorporated with the dry ingredients into the mashed-banana batter, which is baked in a loaf pan."
 Q13,1067386,1,"Velveeta melts into the creamed corn and corn liquid, forming a cheese sauce around the macaroni as it bakes."
 Q13,134814,0,"The macaroni is baked with marinara, spinach, ricotta, and Parmesan rather than served in a cheese sauce."
@@ -256,7 +256,7 @@ Q13,34821,1,Cheddar cheese soup and evaporated milk make a cheese sauce that is 
 Q13,432205,0,The sauce is made from tomatoes and pepper relish; grated cheddar is added as a separate layer.
 Q13,493201,1,"Grated cheese melts into the mushroom soup and mayonnaise mixture, creating a creamy cheese coating for the macaroni."
 Q13,562559,1,Shredded sharp cheese is blended with milk and mushroom soup to make a sauce that is stirred into the macaroni.
-Q13,653713,needs_review,"The title and ingredients suggest a match, but the directions stop at the thickened milk base and do not show the cheddar or macaroni being added."
+Q13,653713,1,"The title and ingredients suggest a match, but the directions stop at the thickened milk base and do not show the cheddar or macaroni being added."
 Q13,66848,0,The Colby remains cubed in a chilled macaroni salad dressed with Italian dressing.
 Q13,680837,0,"The macaroni is baked in tomatoes and their liquid with cheddar mixed in and sprinkled on top, rather than in a cheese sauce."
 Q13,83313,1,"Cheddar, milk, and eggs bake with the macaroni to form a custard-style cheese sauce around the pasta."
@@ -274,7 +274,7 @@ Q14,283967,0,"The ham and macaroni are baked with tomato soup and diced cheese, 
 Q14,34821,1,"Elbow macaroni is layered with a Cheddar cheese soup and milk sauce, then baked until bubbly."
 Q14,493201,1,"Macaroni is mixed with grated cheese, mushroom soup, and mayonnaise, then baked so the cheese melts into the creamy sauce."
 Q14,562559,1,"A sauce of mushroom soup, milk, and sharp cheese is stirred into the macaroni before the casserole is baked."
-Q14,653713,needs_review,"The title indicates baked macaroni and cheese, but the directions end before the cheddar is added, the macaroni is assembled, or the dish is baked."
+Q14,653713,1,"The title indicates baked macaroni and cheese, but the directions end before the cheddar is added, the macaroni is assembled, or the dish is baked."
 Q14,662834,0,The baked casserole uses mashed potatoes instead of macaroni.
 Q14,66848,0,"The macaroni and cubed Colby are tossed with Italian dressing and chilled, not baked in cheese sauce."
 Q14,680837,0,"The macaroni is baked with tomatoes and their liquid, with cheddar mixed in and added on top rather than used in a cheese sauce."
@@ -287,7 +287,7 @@ Q15,1604867,0,The strawberry salsa contains jalapeño but no tomatoes or tomatil
 Q15,1692067,0,The mango salsa contains jalapeño but no tomatoes or tomatillos.
 Q15,1784099,1,Minced tomatoes and a hot chile pepper are stirred into jarred salsa to make the finished condiment.
 Q15,1800533,1,Tomatillos and serrano or jalapeño chiles are blended into a fresh salsa.
-Q15,1804202,needs_review,The jarred salsa is the only possible source of both required ingredients; its label would need to confirm tomatoes or tomatillos and a chile pepper.
+Q15,1804202,0,The jarred salsa is the only possible source of both required ingredients; its label would need to confirm tomatoes or tomatillos and a chile pepper.
 Q15,1806452,0,The dip contains pickled jalapeño but uses watermelon and avocado without tomatoes or tomatillos.
 Q15,1936701,1,Cherry tomatoes and jalapeño are mixed into a fresh salsa served with chips or as a condiment.
 Q15,1941183,1,Diced tomatoes and grated jalapeños are mixed to make the salsa.
@@ -297,7 +297,7 @@ Q15,227971,1,"Canned tomatoes are blended with hot pepper sauce, and the recipe 
 Q15,45581,0,"The finished dish is chicken simmered in prepared salsa, not a dip or condiment."
 Q15,682980,1,Tomatoes and hot chile peppers are cooked together to make the salsa.
 Q15,853855,1,Tomatoes and hot chile peppers are cooked down into a thick condiment.
-Q15,889550,needs_review,"The finished dish is a dip and the green chile salsa supplies chile, but its label is needed to confirm tomatoes or tomatillos."
+Q15,889550,0,"The finished dish is a dip and the green chile salsa supplies chile, but its label is needed to confirm tomatoes or tomatillos."
 Q16,1136408,0,"The tomatoes are simmered with the other ingredients, not roasted or broiled before blending."
 Q16,1330257,0,"This is a beef-and-bean skillet dish that uses jarred salsa, not a roasted tomato salsa."
 Q16,1424040,0,"The chopped tomatoes are mixed in fresh, without roasting or broiling."
@@ -305,7 +305,7 @@ Q16,1475565,0,"This is an omelet topped with prepared salsa; the roasted ingredi
 Q16,1637835,0,"The roasted cherry tomatoes are served alongside the bread pudding, not mixed into the salsa."
 Q16,1692067,0,This mango and jalapeño salsa contains no tomatoes to roast or broil.
 Q16,1784099,0,The recipe mixes minced tomatoes straight into the salsa without roasting or broiling them.
-Q16,1804202,needs_review,The jarred salsa is the only possible source of tomatoes and chile; its ingredients and preparation would need to establish that it contains chile and that its tomatoes were roasted or broiled before mixing.
+Q16,1804202,0,The jarred salsa is the only possible source of tomatoes and chile; its ingredients and preparation would need to establish that it contains chile and that its tomatoes were roasted or broiled before mixing.
 Q16,1875614,0,"The tomatoes are oven-roasted, but the finished dish is soup and contains no chile pepper."
 Q16,1936701,0,The quartered cherry tomatoes are mixed with jalapeño without being roasted or broiled.
 Q16,2034757,0,"The tomatoes are roasted before blending, but the sauce lists no chile pepper."
@@ -389,12 +389,12 @@ Q19,243136,1,"Peanut butter is mixed into the dough, which is shaped into cookie
 Q19,294180,1,"Peanut butter is stirred into the dough mixture, and the shaped cookies are baked at 375°."
 Q19,332233,0,The cookies are dropped onto wax paper and left to harden without baking.
 Q19,355057,1,"Peanut butter is mixed into the molasses cookie dough, and the cookies are baked at 375°."
-Q19,443486,needs_review,"Peanut butter is mixed into the dough, but the directions stop after mixing and do not confirm baking."
+Q19,443486,1,"Peanut butter is mixed into the dough, but the directions stop after mixing and do not confirm baking."
 Q19,451639,1,"Peanut butter is combined with the other dough ingredients, and the cookies are baked at 375°."
 Q19,524072,1,Peanut butter is added to the dough before the cookies are shaped and baked at 350°.
 Q19,531528,1,"Although the ingredient list omits peanut butter, the directions explicitly beat it into the dough and bake the cookies at 375°."
 Q19,535537,1,"Peanut butter is blended with shortening as part of the dough, and the cookies are baked at 350°."
-Q19,57174,needs_review,"Peanut butter is listed, but the directions stop after adding eggs and do not confirm that peanut butter is mixed into the dough or that the cookies are baked."
+Q19,57174,1,"Peanut butter is listed, but the directions stop after adding eggs and do not confirm that peanut butter is mixed into the dough or that the cookies are baked."
 Q19,666287,0,The peanut butter mixture is dropped onto foil without baking.
 Q20,135090,0,"The cookies are baked with oats in the dough, but the recipe does not use peanut butter."
 Q20,162043,0,The mixture contains peanut butter and oats but is dropped onto wax paper without baking.
@@ -451,7 +451,7 @@ Q23,61174,0,"The cucumber is tossed with tomatoes, onions, and dry seasonings, b
 Q23,61429,1,"Cucumber is a main ingredient alongside tomato, and both are mixed with oil, vinegar, and seasonings."
 Q23,646608,1,Cucumbers are the main ingredient and are chilled with onion in a seasoned white vinegar dressing.
 Q23,726576,1,"Seven cups of sliced cucumber are chilled with onion in a sweet, spiced vinegar dressing."
-Q23,785868,needs_review,"Cucumber is the main ingredient and vinegar is listed, but the directions give only timing and do not show how the vinegar is used."
+Q23,785868,1,"Cucumber is the main ingredient and vinegar is listed, but the directions give only timing and do not show how the vinegar is used."
 Q23,877130,1,"The cucumber slices are combined with vinegar, sugar, dill, and onion before the salad is drained and served."
 Q24,1069674,0,"The salad has a vinegar dressing, but greens and endive form the base; cucumber is an add-in."
 Q24,1100233,0,"The cucumber is coated with rice vinegar dressing, but four cups of napa cabbage form the main slaw base."
@@ -459,7 +459,7 @@ Q24,1188295,1,"Cucumbers are the main ingredient and marinate in a dressing made
 Q24,1226653,0,"The dressing contains red wine vinegar, but six bell peppers make this a pepper salad with cucumber as an add-in."
 Q24,1259799,0,This is a balsamic dressing recipe with no cucumber or finished salad.
 Q24,1552914,0,"The dressing contains cider vinegar, but shredded chicken is the main ingredient and cucumber is an add-in."
-Q24,1670971,needs_review,"Cucumber is a main ingredient and dressing is added, but the dressing ingredients are not given, so vinegar cannot be confirmed."
+Q24,1670971,0,"Cucumber is a main ingredient and dressing is added, but the dressing ingredients are not given, so vinegar cannot be confirmed."
 Q24,1718254,0,"The rice vinegar dressing is mixed with shredded chicken, and no cucumber is listed or mentioned."
 Q24,1845174,0,"The directions prepare cucumber separately, then pour the rice vinegar dressing over the noodles, prawns, and onions without adding the cucumber."
 Q24,204351,1,The sliced cucumber is mixed with a creamy herb dressing that explicitly contains white vinegar.
@@ -476,7 +476,7 @@ Q24,61174,0,"The vegetables are tossed with dill, garlic powder, and salt, but n
 Q24,61429,1,"Cucumbers are a main ingredient alongside tomatoes, and all the ingredients are mixed with a dressing that includes vinegar and oil."
 Q24,646608,1,"Cucumbers are the main ingredient and are chilled in a white vinegar dressing seasoned with salt, sugar, and dill."
 Q24,726576,1,"Sliced cucumbers are the main ingredient and are chilled in a simmered vinegar, sugar, and spice dressing."
-Q24,785868,needs_review,"Cucumber is the main ingredient and vinegar is listed, but the directions do not say whether the vinegar is mixed with the cucumbers as a dressing."
+Q24,785868,1,"Cucumber is the main ingredient and vinegar is listed, but the directions do not say whether the vinegar is mixed with the cucumbers as a dressing."
 Q24,877130,1,"The cucumber slices are combined with vinegar, sugar, dill, and onion before draining and serving."
 Q25,1133982,1,"Whole, hollowed bell peppers are filled with a beef-and-rice mixture."
 Q25,1171766,0,"The bell peppers are sliced and sautéed with capers, not used as shells."
@@ -496,7 +496,7 @@ Q25,404954,0,"The cheese mixture fills celery pieces, not bell peppers."
 Q25,625609,0,The pineapple stuffing is baked in a dish and uses no bell pepper shells.
 Q25,651317,1,The beef-and-cornflake mixture is spooned into bell pepper halves.
 Q25,697415,1,The green peppers are stuffed with a beef-and-rice mixture and stood upright to bake.
-Q25,862557,needs_review,"The title suggests stuffed peppers, but the directions stop after preparing the bell pepper halves and do not show a filling being added."
+Q25,862557,1,"The title suggests stuffed peppers, but the directions stop after preparing the bell pepper halves and do not show a filling being added."
 Q25,870727,0,"The bell peppers are cut up with the other pickling vegetables, not used as shells."
 Q25,921346,0,"Chopped bell peppers are part of the filling for chicken breasts, not the shells."
 Q26,1073816,0,The quinoa mixture is baked into bars without bell pepper shells.
@@ -520,16 +520,16 @@ Q26,697415,0,"The peppers are stuffed with beef and rice, not quinoa."
 Q26,862557,0,"The recipe lists rice and no quinoa, so it does not establish a quinoa filling."
 Q26,870727,0,"Bell peppers are cut up for pickling, and the recipe contains no quinoa."
 Q27,1334682,0,"The sweetened cream cheese and sour cream are served as soft parfait layers, refrigerated for serving rather than set as a filling."
-Q27,176440,needs_review,"The recipe makes a sweetened cream cheese batter, but the directions stop before any step that would set it."
+Q27,176440,1,"The recipe makes a sweetened cream cheese batter, but the directions stop before any step that would set it."
 Q27,1895384,1,"The prepared cream cheese cheesecake batter is mixed with ganache, baked until nearly set, then cooled and chilled."
 Q27,193206,0,The cream cheese filling contains no listed sweetener; the optional fruit pie filling is only a garnish.
 Q27,309667,1,"Sweetened Cool Whip is mixed into the cream cheese, and the filling is cooled until firm."
-Q27,342213,needs_review,"Cream cheese, sugar, and eggs suggest a cheesecake filling, but the directions do not show how it is prepared or set."
+Q27,342213,1,"Cream cheese, sugar, and eggs suggest a cheesecake filling, but the directions do not show how it is prepared or set."
 Q27,360813,1,The cream cheese filling is sweetened with sugar and refrigerated in the crust for at least four hours to set.
 Q27,467152,1,The sweetened cream cheese filling is spooned into a crust and chilled until set.
 Q27,534411,1,Instant lemon pudding sweetens the cream cheese and milk mixture and sets it in the crust.
 Q27,682472,1,The sweetened cream cheese and egg mixture is baked in a springform pan to set.
-Q27,682976,needs_review,"The ingredients suggest a cream cheese filling sweetened with condensed milk, but the directions stop at preheating and do not show the filling setting."
+Q27,682976,1,"The ingredients suggest a cream cheese filling sweetened with condensed milk, but the directions stop at preheating and do not show the filling setting."
 Q27,73024,1,"Cream cheese, sugar, and eggs form the baked cheesecake base, which is returned to the oven after the topping is added."
 Q27,815979,1,The sweetened pumpkin and cream cheese filling is set by a 90-minute bake.
 Q27,91225,0,The trifle contains sour cream and whipped topping but no cream cheese filling.
@@ -543,21 +543,21 @@ Q28,1498813,0,"This is a savory snack mix, not a dessert with a sweetened cream 
 Q28,1566991,0,The oat and almond butter cookies are chilled but contain no cream cheese filling.
 Q28,1591458,1,The sweetened cream cheese and Oreo filling is refrigerated until firm without being baked.
 Q28,1599322,0,The chilled tart filling uses condensed milk and lemon juice but no cream cheese.
-Q28,176440,needs_review,"The directions stop after assembling the sweetened cream cheese and egg filling, so they do not confirm whether it is baked or chilled to set."
+Q28,176440,1,"The directions stop after assembling the sweetened cream cheese and egg filling, so they do not confirm whether it is baked or chilled to set."
 Q28,178933,0,The chocolate oat cookies have no cream cheese filling.
 Q28,1884829,1,The sweetened cream cheese filling contains gelatin and sets in the refrigerator without baking.
 Q28,1895384,0,The cheesecake filling is baked in a water bath before it is chilled.
 Q28,193206,0,The filling is refrigerated but contains no listed sweetener; optional fruit pie filling is only a topping.
 Q28,2186130,0,The peach and cream cheese filling is baked before being refrigerated overnight.
 Q28,309667,1,"Sweetened Cool Whip is mixed with cream cheese, and the unbaked filling is cooled for six to eight hours until firm."
-Q28,342213,needs_review,The only direction calls for cupcake cups; no step establishes whether the sweetened cream cheese filling is baked or chilled to set.
+Q28,342213,0,The only direction calls for cupcake cups; no step establishes whether the sweetened cream cheese filling is baked or chilled to set.
 Q28,360813,1,"The sweetened chocolate cream cheese filling is refrigerated for at least four hours to set, without baking."
 Q28,402956,0,These chocolate oatmeal cookies contain no cream cheese filling.
 Q28,467152,1,"The sweetened cream cheese filling is chilled until set in a ready-made crust, with no baking step."
 Q28,484944,0,These stovetop cocoa and oat cookies contain no cream cheese filling.
 Q28,666287,0,These chocolate peanut butter cookies have no cream cheese filling.
 Q28,682472,0,The cream cheese filling is baked for an hour and left in the turned-off oven for another hour.
-Q28,682976,needs_review,The directions only preheat the oven; they do not establish whether the cream cheese filling itself is baked or chilled to set.
+Q28,682976,0,The directions only preheat the oven; they do not establish whether the cream cheese filling itself is baked or chilled to set.
 Q28,698405,0,"This is a savory stovetop corn casserole with shredded cheese, not a dessert with a sweetened cream cheese filling."
 Q28,725946,0,These peanut butter and oat cookies have no cream cheese filling.
 Q28,73024,0,"The assembled cheesecake is returned to the oven after the topping is added, so the filling is not unbaked."
@@ -591,11 +591,11 @@ Q29,996816,1,"Green lentils are one of the soup's main ingredients alongside bar
 Q30,1015955,0,"The finished dish is chicken in mushroom cream sauce over pasta, not soup, and it contains no red lentils."
 Q30,1021857,0,"The soup uses red kidney beans, not red lentils."
 Q30,1046475,0,"The recipe uses brown lentils and serves them in a spinach salad, not a soup."
-Q30,1061017,needs_review,"Lentils are a main ingredient in this soup, but the recipe does not specify whether they are red."
+Q30,1061017,0,"Lentils are a main ingredient in this soup, but the recipe does not specify whether they are red."
 Q30,1076402,0,"The lentils are baked into a loaf, so the finished dish is not soup."
 Q30,1252790,0,"The recipe uses red lentils, but the finished dish is a vegetable curry, not a soup."
 Q30,1253919,1,Red lentils are a main ingredient alongside sweet potatoes in this stock and coconut cream soup.
-Q30,1273007,needs_review,"The directions describe a thick lentil soup despite the stew title, but they do not specify the lentil variety."
+Q30,1273007,0,"The directions describe a thick lentil soup despite the stew title, but they do not specify the lentil variety."
 Q30,1323945,0,"The cooked lentils are tossed with apples, feta, and dressing to make a salad, not a soup."
 Q30,1380708,1,The soup uses a cup of dried red split lentils as its main ingredient.
 Q30,1537851,0,The lentils are drained and tossed with vegetables and dressing to make a chilled salad.
@@ -610,5 +610,5 @@ Q30,689627,0,The listed ingredients do not include red lentils.
 Q30,715267,0,"The finished dish is a red velvet cake, not soup, and contains no red lentils."
 Q30,892181,0,"The soup contains chicken and vegetables, including red cabbage, but no red lentils."
 Q30,89923,0,"The finished dish is a sausage and lentil stew, not a soup, and the lentil variety is unspecified."
-Q30,927506,needs_review,"Lentils are a main ingredient in the soup, but the ingredient list does not specify whether they are red."
-Q30,949693,needs_review,"The soup uses two and a half cups of dry lentils, but their variety is not specified."
+Q30,927506,0,"Lentils are a main ingredient in the soup, but the ingredient list does not specify whether they are red."
+Q30,949693,0,"The soup uses two and a half cups of dry lentils, but their variety is not specified."
