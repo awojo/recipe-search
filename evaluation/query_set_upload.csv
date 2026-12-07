@@ -1,0 +1,31 @@
+query_id,query,relevance_determination,boolean_analog
+Q1,chicken soup,The finished dish is a soup containing chicken meat and broth or stock. Broth made during cooking qualifies.,soup AND chicken meat AND (broth OR stock)
+Q2,chicken soup without dairy,"The recipe meets Q1 and uses no dairy ingredients, such as milk, cream, butter, or cheese. Check both the ingredient list and the directions.",soup AND chicken meat AND (broth OR stock) AND NOT(dairy ingredient used)
+Q3,apple pie,The finished dish is a pie with apples as the main filling. Any crust type qualifies.,pie AND apples as main filling
+Q4,apple pie with crumb crust,"The recipe meets Q3 and uses crumbs, such as crushed graham crackers or cookies, to form the bottom crust. A crumb topping alone is insufficient.",pie AND apples as main filling AND bottom crust made from crumbs
+Q5,buttermilk pancakes,The finished dish is pancakes made with buttermilk in the batter or with a mix explicitly identified as a buttermilk pancake mix. Baking soda is optional.,pancakes AND (buttermilk in batter OR buttermilk pancake mix used)
+Q6,buttermilk pancakes without eggs,"The recipe meets Q5, calls for no eggs or egg ingredients in the batter, and uses an egg-free mix if a mix is used. Flag the result for review if the mix’s egg content is unspecified.",pancakes AND (buttermilk in batter OR buttermilk pancake mix used) AND NOT(egg added to batter) AND (no mix used OR mix confirmed egg-free)
+Q7,lamb stew,"The finished dish is a stew containing lamb, potatoes, carrots, and onions, cooked in broth, stock, or water. Any cooking vessel qualifies.",stew AND lamb AND potatoes AND carrots AND onions AND (broth OR stock OR water used for cooking)
+Q8,slow cooker lamb stew,"The recipe meets Q7 and directs the cook to use an electric slow cooker, such as a Crock-Pot, to cook the stew. A Dutch oven by itself is insufficient.",stew AND lamb AND potatoes AND carrots AND onions AND (broth OR stock OR water used for cooking) AND stew cooked in electric slow cooker
+Q9,spaghetti Meat Sauce,"The recipe makes a tomato-based sauce for spaghetti containing meat, onions, and garlic. The recipe may be for the sauce alone. Oregano and added liquid are optional.",tomato-based spaghetti sauce AND meat AND onions AND garlic
+Q10,spaghetti meat sauce with ground pork,The recipe meets Q9 and uses ground pork in the sauce. A blend of ground pork and another meat qualifies.,tomato-based spaghetti sauce AND meat AND onions AND garlic AND ground pork used in sauce
+Q11,banana bread,A baked loaf with mashed or puréed banana mixed into the batter.,baked loaf AND (mashed banana OR banana purée) in batter
+Q12,banana bread with walnuts,A baked banana loaf with walnuts mixed into the batter. Walnuts used only as a topping do not qualify.,baked loaf AND (mashed banana OR banana purée) in batter AND walnuts in batter
+Q13,macaroni and cheese,Macaroni served in a cheese sauce. Baked and stovetop versions qualify.,macaroni AND cheese sauce
+Q14,baked macaroni and cheese,Macaroni and cheese sauce are assembled and baked together.,macaroni AND cheese sauce AND assembled dish baked
+Q15,salsa,A dip or condiment made from tomatoes or tomatillos and at least one chile pepper. Fresh and cooked versions qualify.,(dip OR condiment) AND (tomatoes OR tomatillos) AND chile pepper
+Q16,roasted tomato salsa,A salsa made with tomatoes and chile pepper. The tomatoes are roasted or broiled before the salsa is mixed or blended.,(dip OR condiment) AND (tomatoes OR tomatillos) AND chile pepper AND tomatoes AND (tomatoes roasted OR tomatoes broiled) before mixing
+Q17,shrimp tacos,Shrimp is a main filling in a taco served in a tortilla or taco shell.,(tortilla OR taco shell) AND shrimp as main filling
+Q18,grilled shrimp tacos,Shrimp is grilled and used as a main filling in a taco. Grilling only the tortilla does not qualify.,(tortilla OR taco shell) AND shrimp as main filling AND shrimp grilled
+Q19,peanut butter cookies,Baked cookies contain peanut butter mixed into the dough. Peanut butter used only as a topping or filling does not qualify.,baked cookies AND peanut butter in dough
+Q20,oatmeal peanut butter cookies,The recipe meets Q19 and uses oats in the dough.,baked cookies AND peanut butter in dough AND oats in dough
+Q21,hummus,A dip or spread made by blending or mashing chickpeas. Tahini is optional.,(dip OR spread) AND (blended chickpeas OR mashed chickpeas)
+Q22,hummus without tahini,A chickpea dip or spread whose ingredients and directions call for no tahini.,(dip OR spread) AND (blended chickpeas OR mashed chickpeas) AND NOT(tahini called for in ingredients OR directions)
+Q23,cucumber salad,Cucumber is the main ingredient and is tossed or mixed with a dressing.,cucumber as main ingredient AND cucumber mixed with dressing
+Q24,cucumber salad with vinegar dressing,The recipe meets Q23 and uses vinegar in the dressing.,cucumber as main ingredient AND cucumber mixed with dressing AND vinegar in dressing
+Q25,stuffed bell peppers,The recipe uses whole or halved bell peppers as shells and places a filling inside them.,bell pepper shells AND filling placed inside
+Q26,quinoa stuffed bell peppers,The recipe meets Q25 and uses quinoa as part of the filling. Quinoa served only on the side does not qualify.,bell pepper shells AND filling placed inside AND quinoa in filling
+Q27,cheesecake,"A dessert with a set, sweetened cream cheese filling. Baked and chilled versions qualify.",dessert AND sweetened cream cheese filling AND filling set
+Q28,no-bake cheesecake,A dessert with a sweetened cream cheese filling that sets by chilling. A separately baked crust is acceptable.,dessert AND sweetened cream cheese filling AND filling set AND filling chilled to set AND NOT(filling baked)
+Q29,lentil soup,The finished dish is a soup with lentils as a main ingredient. Whole and blended lentils qualify.,soup AND lentils as main ingredient
+Q30,red lentil soup,The recipe meets Q29 and uses red lentils as a main ingredient. Other lentils may also be present.,soup AND lentils as main ingredient AND red lentils as main ingredient
