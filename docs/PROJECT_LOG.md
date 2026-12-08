@@ -72,7 +72,7 @@ Planned components:
 - Individual query analysis.
 - Responsive desktop and mobile layouts.
 - Local execution.
-- Public deployment if licensing and free hosting permit.
+- Public deployment was considered but not pursued.
 
 The web application must not compromise the existing
 retrieval system or experimental reproducibility.
@@ -107,3 +107,20 @@ The original retrieval algorithms and experimental
 results were preserved.
 
 No additional paid services or API calls were required.
+
+## December 7, 2026: Final Application Verification
+
+- Published the web application to GitHub.
+- Verified all 57 automated tests without resource warnings.
+- Created and verified a complete Git history backup.
+- Created a fresh GitHub clone and Python environment.
+- Installed all required dependencies.
+- Copied the existing verified recipe sample.
+- Regenerated rankings for all six configurations.
+- Passed all 57 tests in 9.712 seconds.
+- Verified application functionality in the browser.
+
+Local execution was selected for the recorded presentation.
+Public hosting is not required.
+
+No additional expenditure was required for the application.

@@ -6,7 +6,8 @@
 |---|---|
 | Evaluation unit tests | 17 passed |
 | Search engine and integration unit tests | 28 passed |
-| Total unit tests | 45 passed |
+| Web application tests | 12 passed |
+| Total automated tests | 57 passed |
 | Dataset fingerprint | 52539e807936 |
 | Corpus size | 10,000 |
 | Evaluation queries | 30 |
@@ -36,11 +37,6 @@
 
 See docs/evaluation_guide.md for execution instructions.
 
-## Web Application
-
-Application verification results will be added
-after implementation.
-
 ## Web application verification
 
 December 7, 2026
@@ -68,3 +64,31 @@ Verified:
 The initial application test run completed in 9.850 seconds.
 Two static file response cleanup warnings were identified
 and addressed in the test implementation.
+
+## Fresh Installation Verification
+
+December 7, 2026
+
+A fresh GitHub clone was created in a temporary directory
+on macOS. Dependencies were installed in a new Python
+virtual environment.
+
+The existing verified 10,000-recipe sample was copied
+into the fresh installation.
+
+All six experimental rankings were regenerated.
+All 57 automated tests passed in 9.712 seconds.
+
+Browser verification confirmed:
+
+- Recipe search and automatic settings refresh.
+- Configuration comparison.
+- Evaluation dashboard and individual query metrics.
+- Q5 precision of 0.4000 for E01 and 0.9000 for E06.
+- Recipe ingredients and cooking directions.
+
+The Git working directory remained clean.
+
+The test reused the prepared dataset sample rather than
+downloading the original dataset again. Compatibility
+on other operating systems was not independently tested.

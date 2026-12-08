@@ -3,36 +3,79 @@
 Name: Andrew Wojciechowski
 Team: The Search Party
 
-## Completed Work
+## Dataset Preparation
 
-- Drew a reproducible random sample of 10,000
-  recipes from RecipeNLG.
-- Implemented normalization, whitespace and regex
-  tokenization, stopword removal, and Porter stemming.
-- Implemented an inverted index with TF, TF-IDF,
-  and BM25 ranking.
+- Implemented reproducible reservoir sampling of
+  10,000 recipes from the RecipeNLG dataset.
+- Preserved original recipe identifiers.
+- Used a fixed random seed to ensure consistent
+  samples across team members and experiments.
+
+## Text Processing
+
+- Implemented text normalization, including lowercase
+  conversion, accent removal and apostrophe normalization.
+- Implemented whitespace and regex tokenization.
+- Integrated optional stopword removal using the
+  198-word NLTK English stopword list.
+- Integrated NLTK Porter stemming.
+- Applied consistent preprocessing to documents
+  and search queries.
+
+## Retrieval System Architecture
+
+- Designed and implemented the Python recipe search engine.
+- Implemented an inverted index containing recipe
+  identifiers and term frequencies.
+- Indexed recipe titles, ingredients and cooking directions.
+- Applied triple weighting to recipe titles.
+- Implemented document length and vector normalization.
+- Implemented deterministic ordering for tied scores.
+
+## Ranking Methods
+
+- Implemented logarithmic term frequency weighting
+  and cosine similarity.
+- Implemented TF-IDF ranking.
+- Implemented Okapi BM25 with term frequency saturation
+  and document length normalization.
 - Added BM25 as experimental configuration E06.
-- Indexed recipe titles, ingredients, and directions,
-  with titles counted three times.
-- Developed a command-line search program.
-- Generated ranking files for all experimental
-  configurations in the evaluation format.
-- Developed a program that lists the pooled recipes
-  to judge for each query.
-- Created 28 unit tests and verified that all passed.
-- Compared ranking scores with an independent
-  scikit-learn and NumPy implementation.
-- Documented the search engine design and usage.
+- Investigated title weighting, direction indexing
+  and term frequency scaling using development queries
+  separate from the final evaluation set.
 
-## Pending Work
+## Experiment Integration
 
-- Generate rankings for the final queries.
-- Interpretation of experimental results.
-- Final report and presentation.
+- Developed the command-line recipe search program.
+- Implemented the experimental ranking generation utility.
+- Generated ranking files in the shared evaluation format.
+- Developed the pooled judging sheet generation utility.
+- Established the retrieval components used by the team's
+  final six-configuration experimental evaluation.
+
+## Testing and Verification
+
+- Developed 28 automated tests covering preprocessing,
+  retrieval, ranking, sampling and experiment utilities.
+- Verified all 28 tests passed.
+- Compared ranking scores with an independent implementation
+  using scikit-learn and NumPy.
+- Verified numerical differences below 1e-14.
+
+## Documentation
+
+- Documented system architecture and implementation.
+- Documented ranking formulas and design decisions.
+- Prepared search engine execution instructions.
+- Documented retrieval limitations.
+- Prepared presentation content covering the system,
+  preprocessing and ranking methods.
 
 ## Development Tools
 
-Python, NLTK, Git, GitHub, and unittest.
+Python, NLTK, NumPy, scikit-learn, Git, GitHub and unittest.
+
+## AI Assistance
 
 Claude Code assisted with implementation, test development,
 and documentation at my direction.

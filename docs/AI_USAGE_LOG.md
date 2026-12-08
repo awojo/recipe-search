@@ -118,12 +118,6 @@ and required no additional language model API calls.
 This disclosure summarizes Aayush's AI-assisted work.
 It does not replace the other contributors' disclosures.
 
-## Planned Web Application
-
-AI assistance for web application implementation,
-testing, and deployment will be documented here
-as that work is completed.
-
 ## Web application development
 
 Date: December 7, 2026

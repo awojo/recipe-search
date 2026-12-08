@@ -53,7 +53,11 @@ The dataset is not included in the GitHub repository.
 
 ## Launching the application
 
-From the repository root, run:
+From the repository root, regenerate the rankings if they are missing:
+
+    python -m src.run_experiments --queries evaluation/query_set_upload.csv --output-dir results/rankings --k 10
+
+Launch the application:
 
     python -m web.app
 
@@ -170,5 +174,5 @@ The original retrieval algorithms and experimental
 results are unchanged by the web interface.
 
 The Flask development server is intended for local use.
-Public deployment requires separate hosting and dataset
-licensing considerations.
+Local execution was selected for the recorded presentation.
+Public deployment is not required.
