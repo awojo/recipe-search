@@ -586,3 +586,52 @@ footer {
     letter-spacing: -0.02em;
     overflow-wrap: break-word;
 }
+
+/* Compact six-configuration evaluation inspection */
+
+@media (min-width: 1100px) {
+    #query-inspection .comparison-grid {
+        grid-template-columns: repeat(6, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    #query-inspection .comparison-column > .panel {
+        padding: 12px;
+    }
+
+    #query-inspection .comparison-column > .panel h2 {
+        font-size: 0.95rem;
+        line-height: 1.3;
+    }
+
+    #query-inspection .recipe-card {
+        padding: 10px;
+    }
+
+    #query-inspection .recipe-card h3 {
+        font-size: 0.85rem;
+    }
+
+    #query-inspection .recipe-top {
+        gap: 6px;
+    }
+
+    #query-inspection .rank {
+        padding: 3px 6px;
+        font-size: 11px;
+    }
+
+    #query-inspection .recipe-meta {
+        font-size: 11px;
+    }
+
+    #query-inspection .ingredient {
+        font-size: 10px;
+        padding: 3px 5px;
+    }
+
+    #query-inspection .recipe-card .secondary {
+        font-size: 11px;
+        padding: 5px 8px;
+    }
+}
